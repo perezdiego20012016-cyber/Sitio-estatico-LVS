@@ -1,0 +1,38 @@
+﻿[
+  {
+    "codigo": "A",
+    "nombre": "Advertencia",
+    "detalle": "Tarjeta amarilla",
+    "fondo": "#fff8db",
+    "borde": "#ffcc00",
+    "texto": "#6b5900",
+    "icono": "#ico-advertencia"
+  },
+  {
+    "codigo": "P",
+    "nombre": "Penalización",
+    "detalle": "Tarjeta roja",
+    "fondo": "#fdeaea",
+    "borde": "#dc2626",
+    "texto": "#7a1410",
+    "icono": "#ico-penalizacion"
+  },
+  {
+    "codigo": "E",
+    "nombre": "Expulsión",
+    "detalle": "Tarjetas juntas",
+    "fondo": "#fdf1e3",
+    "borde": "#ea8c1f",
+    "texto": "#7c4a03",
+    "icono": "#ico-expulsion"
+  },
+  {
+    "codigo": "D",
+    "nombre": "Descalificación",
+    "detalle": "Tarjetas separadas",
+    "fondo": "#eef0f7",
+    "borde": "#41487a",
+    "texto": "#2b3055",
+    "icono": "#ico-descalificacion"
+  }
+]
