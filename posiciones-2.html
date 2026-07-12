@@ -101,17 +101,31 @@
 <main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
 
 	<a href="posiciones.html" class="inline-flex items-center gap-2 text-primary font-bold hover:text-accent-yellow transition-colors mb-10">
-		<span class="material-symbols-outlined" aria-hidden="true">arrow_back</span> Volver a Tabla de Posiciones
+		<span class="material-symbols-outlined" aria-hidden="true">arrow_back</span> Volver
 	</a>
 
-	<!-- Selector de divisional + indicador de actualización -->
-	<div class="flex flex-col sm:flex-row sm:items-center gap-3 mb-10">
-		<label class="flex items-center gap-3 bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-2">
-			<span class="text-label-bold font-label-bold uppercase text-on-surface-variant">Divisional</span>
-			<select id="divisional-regular" class="bg-transparent outline-none text-primary font-bold max-w-[70vw]"></select>
-		</label>
+	<!-- Selector de divisional + botón + indicador -->
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-10">
+
+	<label class="flex items-center gap-3 bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-2">
+		<span class="text-label-bold font-label-bold uppercase text-on-surface-variant">Divisional</span>
+		<select id="divisional-regular" class="bg-transparent outline-none text-primary font-bold max-w-[70vw]"></select>
+	</label>
+
+	<div class="flex items-center gap-3">
 		<span id="indicador-update" class="text-sm text-on-surface-variant" role="status"></span>
+
+		<a id="btn-tabla-oficial"
+			href="#"
+			target="_blank"
+			rel="noopener noreferrer"
+			class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-on-primary hover:bg-primary/90 transition-colors">
+			<span class="material-symbols-outlined">open_in_new</span>
+			TABLA OFICIAL / LIVE MATCH
+		</a>
 	</div>
+
+</div>
 
 	<div class="space-y-14">
 		<!-- Ronda Regular -->

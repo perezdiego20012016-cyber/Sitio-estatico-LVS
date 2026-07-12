@@ -9,6 +9,39 @@
   'use strict'
 
   const selector = document.getElementById('divisional-regular')
+  const botonTabla = document.getElementById('btn-tabla-oficial')
+  const linksOficiales = {
+  "APERTURA 2026 — MASCULINO D": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=232",
+  "APERTURA 2026 — MASCULINO E": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=233",
+  "APERTURA 2026 — MASCULINO F": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=234",
+  "APERTURA 2026 — MASCULINO G": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=235",
+  "APERTURA 2026 — MASCULINO H": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=236",
+  "APERTURA 2026 — MASCULINO I": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=237",
+  "APERTURA 2026 — MASCULINO J": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=238",
+  "APERTURA 2026 — MASCULINO K": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=253",
+
+  "APERTURA 2026 — FEMENINO D": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=243",
+  "APERTURA 2026 — FEMENINO F": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=245",
+  "APERTURA 2026 — FEMENINO G": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=246",
+  "APERTURA 2026 — FEMENINO H": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=247",
+  "APERTURA 2026 — FEMENINO I": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=248",
+  "APERTURA 2026 — FEMENINO J": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=249",
+  "APERTURA 2026 — FEMENINO K": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=250"
+}
+
+function actualizarLinkTabla(nombreDivisional) {
+  if (!botonTabla) return
+
+  const link = linksOficiales[nombreDivisional]
+
+  if (link) {
+    botonTabla.href = link
+    botonTabla.classList.remove('opacity-50', 'pointer-events-none')
+  } else {
+    botonTabla.href = '#'
+    botonTabla.classList.add('opacity-50', 'pointer-events-none')
+  }
+}
   if (!selector) return // solo corre en posiciones-2.html
 
   let datosCurrent = null
@@ -66,11 +99,14 @@
     if (prev && datos[prev]?.regular) selector.value = prev
   }
 
-  function renderDivisional(nombre) {
-    const data = datosCurrent[nombre]
-    if (!data?.regular) return
-    document.getElementById('tbody-regular').innerHTML = renderFilas(data.regular, nombre)
-  }
+function renderDivisional(nombre) {
+  const data = datosCurrent[nombre]
+  if (!data?.regular) return
+
+  document.getElementById('tbody-regular').innerHTML = renderFilas(data.regular, nombre)
+
+  actualizarLinkTabla(nombre)
+}
 
   function cargarDatos(datos) {
     datosCurrent = datos

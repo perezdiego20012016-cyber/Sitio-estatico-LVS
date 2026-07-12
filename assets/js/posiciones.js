@@ -4,10 +4,39 @@
  * clases CSS (Tailwind del sitio). Flujo: seed datos/datos.js →
  * actualización en background (php/actualizador.php) → walkovers.
  */
-;(() => {
+; (() => {
   'use strict'
 
   const selector = document.getElementById('divisional')
+  const botonTabla = document.getElementById('btn-tabla-oficial')
+
+  const linksOficiales = {
+    "APERTURA 2026 — MASCULINO PRIMERA": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=228",
+    "APERTURA 2026 — FEMENINO PRIMERA": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=239",
+    "APERTURA 2026 — MASCULINO A": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=229",
+    "APERTURA 2026 — FEMENINO A": "	https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=240",
+    "APERTURA 2026 — MASCULINO B": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=230",
+    "APERTURA 2026 — FEMENINO B": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=241",
+    "APERTURA 2026 — MASCULINO C": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=231",
+    "APERTURA 2026 — FEMENINO C": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=242",
+    "APERTURA 2026 — FEMENINO E": "https://livosur-web.dataproject.com/CompetitionHome.aspx?ID=244",
+
+    // ...seguís con todas las divisionales
+  }
+
+  function actualizarLinkTabla(nombreDivisional) {
+    if (!botonTabla) return
+
+    const link = linksOficiales[nombreDivisional]
+
+    if (link) {
+      botonTabla.href = link
+      botonTabla.classList.remove('opacity-50', 'pointer-events-none')
+    } else {
+      botonTabla.href = '#'
+      botonTabla.classList.add('opacity-50', 'pointer-events-none')
+    }
+  }
   if (!selector) return // solo corre en posiciones.html
 
   // datosCurrent guarda los datos activos; se actualiza en background
@@ -83,6 +112,7 @@
     if (last) {
       document.getElementById('badge-descenso').textContent = `Puestos 6–${last.pos}`
     }
+    actualizarLinkTabla(nombre)
   }
 
   function cargarDatos(datos) {
@@ -94,10 +124,10 @@
   // Penalizaciones de walkover: re-renderizan la divisional activa al llegar
   function aplicarWalkovers(rows) {
     walkoverMap = {}
-    ;(rows || []).forEach((r) => {
-      const v = parseInt(r.valor, 10)
-      if (Number.isInteger(v)) walkoverMap[claveWO(r.divisional, r.equipo)] = v
-    })
+      ; (rows || []).forEach((r) => {
+        const v = parseInt(r.valor, 10)
+        if (Number.isInteger(v)) walkoverMap[claveWO(r.divisional, r.equipo)] = v
+      })
     if (datosCurrent && selector.value) renderDivisional(selector.value)
   }
 
@@ -142,5 +172,5 @@
   fetch('php/walkover.php?action=list')
     .then((r) => (r.ok ? r.json() : null))
     .then((d) => { if (d && d.ok) aplicarWalkovers(d.rows || []) })
-    .catch(() => {})
+    .catch(() => { })
 })()
