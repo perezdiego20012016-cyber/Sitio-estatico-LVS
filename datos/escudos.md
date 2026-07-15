@@ -124,8 +124,7 @@ Listado generado a partir de `sitio_estatico/assets/img/Escudos` (131 archivos).
 | UCU | `assets/img/Escudos/UCU.jpeg` |
 | UGAB | `assets/img/Escudos/UGAB.png` |
 | ULBRA | `assets/img/Escudos/ULBRA.png` |
-| UP | `assets/img/Escudos/UP.png` |
-| UP | `assets/img/Escudos/up.jpg` |
+| Uruguay Peñarol | `assets/img/Escudos/UP.png` |
 | Udelar | `assets/img/Escudos/Udelar.jpeg` |
 | Union | `assets/img/Escudos/UNION.jpeg` |
 | Union 4 de julio | `assets/img/Escudos/Union 4 de julio.jpg` |
@@ -134,13 +133,4 @@ Listado generado a partir de `sitio_estatico/assets/img/Escudos` (131 archivos).
 | Urupan | `assets/img/Escudos/Urupan.jpeg` |
 | Zentrum | `assets/img/Escudos/Zentrum.jpeg` |
 | Zou | `assets/img/Escudos/Zou.jpeg` |
-
-> **Nota UP:** hay dos archivos para el mismo club (`UP.png` y `up.jpg`). Revisar cuál es el correcto y borrar el otro; por ahora el generador de fixture usa el primero que encuentra (`UP.png`).
-
-## Sin identificar
-
-Estos archivos no tienen un nombre reconocible como club (nombres genéricos de export o siglas sin coincidencia en el fixture). Revisar manualmente a qué club corresponde cada uno antes de usarlos:
-
-| Archivo | Ruta |
-| --- | --- |
-| WhatsApp Image 2026-01-15 at 18.07.31.jpeg | `assets/img/Escudos/WhatsApp Image 2026-01-15 at 18.07.31.jpeg` |
+| Universal | `assets/img/Escudos/Universal.jpeg` |

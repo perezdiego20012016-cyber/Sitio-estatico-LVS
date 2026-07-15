@@ -1,0 +1,652 @@
+[
+ {
+  "nombre": "San Jose de la Providencia",
+  "clave": "SAN JOSE DE LA PROVIDENCIA",
+  "ruta": "assets/img/Escudos/San Jose de la Providencia.png"
+ },
+ {
+  "nombre": "Deportivo Maldonado",
+  "clave": "DEPORTIVO MALDONADO",
+  "ruta": "assets/img/Escudos/deportivo maldonado.jpg"
+ },
+ {
+  "nombre": "Poli paso carrasco",
+  "clave": "POLI PASO CARRASCO",
+  "ruta": "assets/img/Escudos/Poli paso carrasco.jpeg"
+ },
+ {
+  "nombre": "Defensor de mldo",
+  "clave": "DEFENSOR DE MLDO",
+  "ruta": "assets/img/Escudos/Defensor de mldo.jpg"
+ },
+ {
+  "nombre": "Escudo Bajada 25",
+  "clave": "ESCUDO BAJADA 25",
+  "ruta": "assets/img/Escudos/Escudo Bajada 25.jpg"
+ },
+ {
+  "nombre": "Plaza n. helvecia",
+  "clave": "PLAZA N HELVECIA",
+  "ruta": "assets/img/Escudos/Plaza n. helvecia.jpg"
+ },
+ {
+  "nombre": "Union 4 de julio",
+  "clave": "UNION 4 DE JULIO",
+  "ruta": "assets/img/Escudos/Union 4 de julio.jpg"
+ },
+ {
+  "nombre": "Heroica Celtics",
+  "clave": "HEROICA CELTICS",
+  "ruta": "assets/img/Escudos/heroicas.jpg"
+ },
+ {
+  "nombre": "Miramar Legends",
+  "clave": "MIRAMAR LEGENDS",
+  "ruta": "assets/img/Escudos/miramar legends.jpeg"
+ },
+ {
+  "nombre": "Uruguay Peñarol",
+  "clave": "URUGUAY PENAROL",
+  "ruta": "assets/img/Escudos/UP.png"
+ },
+ {
+  "nombre": "Bigua Biarritz",
+  "clave": "BIGUA BIARRITZ",
+  "ruta": "assets/img/Escudos/bigua.jpg"
+ },
+ {
+  "nombre": "Centro melilla",
+  "clave": "CENTRO MELILLA",
+  "ruta": "assets/img/Escudos/Centro melilla.jpg"
+ },
+ {
+  "nombre": "Lobas del este",
+  "clave": "LOBAS DEL ESTE",
+  "ruta": "assets/img/Escudos/Lobas del este.jpeg"
+ },
+ {
+  "nombre": "SJ de carrasco",
+  "clave": "SJ DE CARRASCO",
+  "ruta": "assets/img/Escudos/SJ de carrasco.jpeg"
+ },
+ {
+  "nombre": "Canelon chico",
+  "clave": "CANELON CHICO",
+  "ruta": "assets/img/Escudos/Canelon chico.jpg"
+ },
+ {
+  "nombre": "Empalme olmos",
+  "clave": "EMPALME OLMOS",
+  "ruta": "assets/img/Escudos/Empalme olmos.jpeg"
+ },
+ {
+  "nombre": "Huracan buceo",
+  "clave": "HURACAN BUCEO",
+  "ruta": "assets/img/Escudos/Huracan buceo.png"
+ },
+ {
+  "nombre": "Juan Ferreira",
+  "clave": "JUAN FERREIRA",
+  "ruta": "assets/img/Escudos/juanfe.jpg"
+ },
+ {
+  "nombre": "Pan de azucar",
+  "clave": "PAN DE AZUCAR",
+  "ruta": "assets/img/Escudos/Pan de azucar.jpg"
+ },
+ {
+  "nombre": "Parque Cubano",
+  "clave": "PARQUE CUBANO",
+  "ruta": "assets/img/Escudos/parque-cubano1.png"
+ },
+ {
+  "nombre": "Playa Pascual",
+  "clave": "PLAYA PASCUAL",
+  "ruta": "assets/img/Escudos/playa pascual.jpeg"
+ },
+ {
+  "nombre": "Union vecinal",
+  "clave": "UNION VECINAL",
+  "ruta": "assets/img/Escudos/Union vecinal.jpg"
+ },
+ {
+  "nombre": "Dep. Montañes",
+  "clave": "DEP MONTANES",
+  "ruta": "assets/img/Escudos/Dep. Montañes.jpg"
+ },
+ {
+  "nombre": "Desplazadpos",
+  "clave": "DESPLAZADPOS",
+  "ruta": "assets/img/Escudos/Desplazadpos.jpg"
+ },
+ {
+  "nombre": "Fuerza Aerea",
+  "clave": "FUERZA AEREA",
+  "ruta": "assets/img/Escudos/fuerza aerea.jpg"
+ },
+ {
+  "nombre": "Lanza mexico",
+  "clave": "LANZA MEXICO",
+  "ruta": "assets/img/Escudos/Lanza mexico.jpg"
+ },
+ {
+  "nombre": "Aires Puros",
+  "clave": "AIRES PUROS",
+  "ruta": "assets/img/Escudos/Aires Puros.jpeg"
+ },
+ {
+  "nombre": "Barra voley",
+  "clave": "BARRA VOLEY",
+  "ruta": "assets/img/Escudos/Barra voley.jpeg"
+ },
+ {
+  "nombre": "Bella Vista",
+  "clave": "BELLA VISTA",
+  "ruta": "assets/img/Escudos/Bella Vista.jpg"
+ },
+ {
+  "nombre": "Esc. Militar",
+  "clave": "ESC MILITAR",
+  "ruta": "assets/img/Escudos/Esc. Militar.jpeg"
+ },
+ {
+  "nombre": "Larreborges",
+  "clave": "LARREBORGES",
+  "ruta": "assets/img/Escudos/Larreborges.jpg"
+ },
+ {
+  "nombre": "Las orionas",
+  "clave": "LAS ORIONAS",
+  "ruta": "assets/img/Escudos/Las orionas.jpeg"
+ },
+ {
+  "nombre": "Las piedras",
+  "clave": "LAS PIEDRAS",
+  "ruta": "assets/img/Escudos/Las piedras.jpeg"
+ },
+ {
+  "nombre": "Los cuervos",
+  "clave": "LOS CUERVOS",
+  "ruta": "assets/img/Escudos/Los cuervos.png"
+ },
+ {
+  "nombre": "Los titanes",
+  "clave": "LOS TITANES",
+  "ruta": "assets/img/Escudos/Los titanes.png"
+ },
+ {
+  "nombre": "Santa Voley",
+  "clave": "SANTA VOLEY",
+  "ruta": "assets/img/Escudos/santa voley.jpg"
+ },
+ {
+  "nombre": "Tiempo Cero",
+  "clave": "TIEMPO CERO",
+  "ruta": "assets/img/Escudos/tiempo cero.jpeg"
+ },
+ {
+  "nombre": "17 de Mayo",
+  "clave": "17 DE MAYO",
+  "ruta": "assets/img/Escudos/logo 17 de mayo.jpg"
+ },
+ {
+  "nombre": "Champagnat",
+  "clave": "CHAMPAGNAT",
+  "ruta": "assets/img/Escudos/Champagnat.jpg"
+ },
+ {
+  "nombre": "Costa Azul",
+  "clave": "COSTA AZUL",
+  "ruta": "assets/img/Escudos/costa azul.jpg"
+ },
+ {
+  "nombre": "Infit Club",
+  "clave": "INFIT CLUB",
+  "ruta": "assets/img/Escudos/Infit Club.jpeg"
+ },
+ {
+  "nombre": "Montevideo",
+  "clave": "MONTEVIDEO",
+  "ruta": "assets/img/Escudos/Montevideo.jpg"
+ },
+ {
+  "nombre": "Achacados",
+  "clave": "ACHACADOS",
+  "ruta": "assets/img/Escudos/Achacados.jpeg"
+ },
+ {
+  "nombre": "Bulinbaba",
+  "clave": "BULINBABA",
+  "ruta": "assets/img/Escudos/Bulinbaba.jpg"
+ },
+ {
+  "nombre": "City Park",
+  "clave": "CITY PARK",
+  "ruta": "assets/img/Escudos/City Park.jpeg"
+ },
+ {
+  "nombre": "El bosque",
+  "clave": "EL BOSQUE",
+  "ruta": "assets/img/Escudos/El bosque.png"
+ },
+ {
+  "nombre": "Ituzaingo",
+  "clave": "ITUZAINGO",
+  "ruta": "assets/img/Escudos/Ituzaingo.jpg"
+ },
+ {
+  "nombre": "La franja",
+  "clave": "LA FRANJA",
+  "ruta": "assets/img/Escudos/La franja.jpeg"
+ },
+ {
+  "nombre": "Milenials",
+  "clave": "MILENIALS",
+  "ruta": "assets/img/Escudos/Milenials.jpeg"
+ },
+ {
+  "nombre": "Monterrey",
+  "clave": "MONTERREY",
+  "ruta": "assets/img/Escudos/Monterrey.jpg"
+ },
+ {
+  "nombre": "Rentistas",
+  "clave": "RENTISTAS",
+  "ruta": "assets/img/Escudos/Rentistas.jpg"
+ },
+ {
+  "nombre": "San Pablo",
+  "clave": "SAN PABLO",
+  "ruta": "assets/img/Escudos/San Pablo.jpeg"
+ },
+ {
+  "nombre": "San pedro",
+  "clave": "SAN PEDRO",
+  "ruta": "assets/img/Escudos/San pedro.jpg"
+ },
+ {
+  "nombre": "Sauce bbc",
+  "clave": "SAUCE BBC",
+  "ruta": "assets/img/Escudos/Sauce bbc.jpg"
+ },
+ {
+  "nombre": "Universal",
+  "clave": "UNIVERSAL",
+  "ruta": "assets/img/Escudos/Universal.jpeg"
+ },
+ {
+  "nombre": "Albatros",
+  "clave": "ALBATROS",
+  "ruta": "assets/img/Escudos/Albatros.jpeg"
+ },
+ {
+  "nombre": "Bohemios",
+  "clave": "BOHEMIOS",
+  "ruta": "assets/img/Escudos/Bohemios.png"
+ },
+ {
+  "nombre": "Cabernet",
+  "clave": "CABERNET",
+  "ruta": "assets/img/Escudos/Cabernet.jpeg"
+ },
+ {
+  "nombre": "Comp. Itu",
+  "clave": "COMP ITU",
+  "ruta": "assets/img/Escudos/Comp. Itu.jpg"
+ },
+ {
+  "nombre": "Hebraica",
+  "clave": "HEBRAICA",
+  "ruta": "assets/img/Escudos/Hebraica.png"
+ },
+ {
+  "nombre": "L´avenir",
+  "clave": "L AVENIR",
+  "ruta": "assets/img/Escudos/L´avenir.jpg"
+ },
+ {
+  "nombre": "Nacional",
+  "clave": "NACIONAL",
+  "ruta": "assets/img/Escudos/Nacional.png"
+ },
+ {
+  "nombre": "Parada 6",
+  "clave": "PARADA 6",
+  "ruta": "assets/img/Escudos/Parada 6.jpg"
+ },
+ {
+  "nombre": "Plaza 11",
+  "clave": "PLAZA 11",
+  "ruta": "assets/img/Escudos/Plaza 11.png"
+ },
+ {
+  "nombre": "Poquitos",
+  "clave": "POQUITOS",
+  "ruta": "assets/img/Escudos/poquitos.jpg"
+ },
+ {
+  "nombre": "Progreso",
+  "clave": "PROGRESO",
+  "ruta": "assets/img/Escudos/Progreso.jpeg"
+ },
+ {
+  "nombre": "San juan",
+  "clave": "SAN JUAN",
+  "ruta": "assets/img/Escudos/San juan.jpg"
+ },
+ {
+  "nombre": "Union v8",
+  "clave": "UNION V8",
+  "ruta": "assets/img/Escudos/Union v8.jpeg"
+ },
+ {
+  "nombre": "Alkimia",
+  "clave": "ALKIMIA",
+  "ruta": "assets/img/Escudos/Alkimia.jpg"
+ },
+ {
+  "nombre": "Areteia",
+  "clave": "ARETEIA",
+  "ruta": "assets/img/Escudos/areteia.jpeg"
+ },
+ {
+  "nombre": "Barbato",
+  "clave": "BARBATO",
+  "ruta": "assets/img/Escudos/Barbato.png"
+ },
+ {
+  "nombre": "Cabrera",
+  "clave": "CABRERA",
+  "ruta": "assets/img/Escudos/Cabrera.png"
+ },
+ {
+  "nombre": "Country",
+  "clave": "COUNTRY",
+  "ruta": "assets/img/Escudos/country.jpeg"
+ },
+ {
+  "nombre": "Crandon",
+  "clave": "CRANDON",
+  "ruta": "assets/img/Escudos/Crandon.jpg"
+ },
+ {
+  "nombre": "Enfoque",
+  "clave": "ENFOQUE",
+  "ruta": "assets/img/Escudos/Enfoque.png"
+ },
+ {
+  "nombre": "Lagomar",
+  "clave": "LAGOMAR",
+  "ruta": "assets/img/Escudos/lagomar.jpg"
+ },
+ {
+  "nombre": "Legends",
+  "clave": "LEGENDS",
+  "ruta": "assets/img/Escudos/Legends.jpeg"
+ },
+ {
+  "nombre": "Machake",
+  "clave": "MACHAKE",
+  "ruta": "assets/img/Escudos/Machake.jpeg"
+ },
+ {
+  "nombre": "Nautico",
+  "clave": "NAUTICO",
+  "ruta": "assets/img/Escudos/Nautico.jpg"
+ },
+ {
+  "nombre": "Neptuno",
+  "clave": "NEPTUNO",
+  "ruta": "assets/img/Escudos/Neptuno.png"
+ },
+ {
+  "nombre": "No pica",
+  "clave": "NO PICA",
+  "ruta": "assets/img/Escudos/No pica.jpg"
+ },
+ {
+  "nombre": "Olimpia",
+  "clave": "OLIMPIA",
+  "ruta": "assets/img/Escudos/Olimpia.png"
+ },
+ {
+  "nombre": "Peñarol",
+  "clave": "PENAROL",
+  "ruta": "assets/img/Escudos/Peñarol.png"
+ },
+ {
+  "nombre": "Plaza 2",
+  "clave": "PLAZA 2",
+  "ruta": "assets/img/Escudos/Plaza 2.png"
+ },
+ {
+  "nombre": "Plaza 4",
+  "clave": "PLAZA 4",
+  "ruta": "assets/img/Escudos/Plaza 4.jpg"
+ },
+ {
+  "nombre": "Plaza 7",
+  "clave": "PLAZA 7",
+  "ruta": "assets/img/Escudos/Plaza 7.png"
+ },
+ {
+  "nombre": "Romanos",
+  "clave": "ROMANOS",
+  "ruta": "assets/img/Escudos/Romanos.jpg"
+ },
+ {
+  "nombre": "Tintoco",
+  "clave": "TINTOCO",
+  "ruta": "assets/img/Escudos/Tintoco.jpeg"
+ },
+ {
+  "nombre": "Tornado",
+  "clave": "TORNADO",
+  "ruta": "assets/img/Escudos/Tornado.jpeg"
+ },
+ {
+  "nombre": "Zentrum",
+  "clave": "ZENTRUM",
+  "ruta": "assets/img/Escudos/Zentrum.jpeg"
+ },
+ {
+  "nombre": "Aguada",
+  "clave": "AGUADA",
+  "ruta": "assets/img/Escudos/Aguada.jpg"
+ },
+ {
+  "nombre": "Atenas",
+  "clave": "ATENAS",
+  "ruta": "assets/img/Escudos/Atenas.jpeg"
+ },
+ {
+  "nombre": "Cesope",
+  "clave": "CESOPE",
+  "ruta": "assets/img/Escudos/cesope.jpg"
+ },
+ {
+  "nombre": "Cordón",
+  "clave": "CORDON",
+  "ruta": "assets/img/Escudos/cordon.png"
+ },
+ {
+  "nombre": "I. beta",
+  "clave": "I BETA",
+  "ruta": "assets/img/Escudos/I. beta.jpg"
+ },
+ {
+  "nombre": "Konrad",
+  "clave": "KONRAD",
+  "ruta": "assets/img/Escudos/Konrad.png"
+ },
+ {
+  "nombre": "La paz",
+  "clave": "LA PAZ",
+  "ruta": "assets/img/Escudos/La paz.jpeg"
+ },
+ {
+  "nombre": "Legado",
+  "clave": "LEGADO",
+  "ruta": "assets/img/Escudos/Legado.jpeg"
+ },
+ {
+  "nombre": "Malvin",
+  "clave": "MALVIN",
+  "ruta": "assets/img/Escudos/Malvin.png"
+ },
+ {
+  "nombre": "Miller",
+  "clave": "MILLER",
+  "ruta": "assets/img/Escudos/miller.jpg"
+ },
+ {
+  "nombre": "Nekoma",
+  "clave": "NEKOMA",
+  "ruta": "assets/img/Escudos/Nekoma.jpeg"
+ },
+ {
+  "nombre": "Sayago",
+  "clave": "SAYAGO",
+  "ruta": "assets/img/Escudos/Sayago.png"
+ },
+ {
+  "nombre": "Scuola",
+  "clave": "SCUOLA",
+  "ruta": "assets/img/Escudos/Scuola.png"
+ },
+ {
+  "nombre": "Suarez",
+  "clave": "SUAREZ",
+  "ruta": "assets/img/Escudos/suarez.jpg"
+ },
+ {
+  "nombre": "Udelar",
+  "clave": "UDELAR",
+  "ruta": "assets/img/Escudos/Udelar.jpeg"
+ },
+ {
+  "nombre": "Urupan",
+  "clave": "URUPAN",
+  "ruta": "assets/img/Escudos/Urupan.jpeg"
+ },
+ {
+  "nombre": "Aigua",
+  "clave": "AIGUA",
+  "ruta": "assets/img/Escudos/Aigua.jpg"
+ },
+ {
+  "nombre": "Cerro",
+  "clave": "CERRO",
+  "ruta": "assets/img/Escudos/Cerro.png"
+ },
+ {
+  "nombre": "Layva",
+  "clave": "LAYVA",
+  "ruta": "assets/img/Escudos/Layva.jpg"
+ },
+ {
+  "nombre": "Solis",
+  "clave": "SOLIS",
+  "ruta": "assets/img/Escudos/Solis.jpeg"
+ },
+ {
+  "nombre": "ULBRA",
+  "clave": "ULBRA",
+  "ruta": "assets/img/Escudos/ULBRA.png"
+ },
+ {
+  "nombre": "Union",
+  "clave": "UNION",
+  "ruta": "assets/img/Escudos/UNION.jpeg"
+ },
+ {
+  "nombre": "BAGE",
+  "clave": "BAGE",
+  "ruta": "assets/img/Escudos/BAGE.jpeg"
+ },
+ {
+  "nombre": "CBPS",
+  "clave": "CBPS",
+  "ruta": "assets/img/Escudos/CBPS.jpeg"
+ },
+ {
+  "nombre": "JMLM",
+  "clave": "JMLM",
+  "ruta": "assets/img/Escudos/JMLM.jpg"
+ },
+ {
+  "nombre": "Soca",
+  "clave": "SOCA",
+  "ruta": "assets/img/Escudos/Soca.jpg"
+ },
+ {
+  "nombre": "Tala",
+  "clave": "TALA",
+  "ruta": "assets/img/Escudos/Tala.png"
+ },
+ {
+  "nombre": "UGAB",
+  "clave": "UGAB",
+  "ruta": "assets/img/Escudos/UGAB.png"
+ },
+ {
+  "nombre": "ACJ",
+  "clave": "ACJ",
+  "ruta": "assets/img/Escudos/acj.jpeg"
+ },
+ {
+  "nombre": "CDV",
+  "clave": "CDV",
+  "ruta": "assets/img/Escudos/CDV.jpeg"
+ },
+ {
+  "nombre": "CPC",
+  "clave": "CPC",
+  "ruta": "assets/img/Escudos/CPC.png"
+ },
+ {
+  "nombre": "CBR",
+  "clave": "CBR",
+  "ruta": "assets/img/Escudos/cbr.jpeg"
+ },
+ {
+  "nombre": "CyV",
+  "clave": "CYV",
+  "ruta": "assets/img/Escudos/cyv.jpg"
+ },
+ {
+  "nombre": "EVP",
+  "clave": "EVP",
+  "ruta": "assets/img/Escudos/evp.jpg"
+ },
+ {
+  "nombre": "IAU",
+  "clave": "IAU",
+  "ruta": "assets/img/Escudos/iau.png"
+ },
+ {
+  "nombre": "OBC",
+  "clave": "OBC",
+  "ruta": "assets/img/Escudos/OBC.png"
+ },
+ {
+  "nombre": "ORT",
+  "clave": "ORT",
+  "ruta": "assets/img/Escudos/ORT.jpg"
+ },
+ {
+  "nombre": "Tao",
+  "clave": "TAO",
+  "ruta": "assets/img/Escudos/Tao.png"
+ },
+ {
+  "nombre": "UCU",
+  "clave": "UCU",
+  "ruta": "assets/img/Escudos/UCU.jpeg"
+ },
+ {
+  "nombre": "Zou",
+  "clave": "ZOU",
+  "ruta": "assets/img/Escudos/Zou.jpeg"
+ }
+]
