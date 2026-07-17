@@ -308,5 +308,31 @@ const DIVISIONALES = {
       { pos:  7, equipo: "LAS PIEDRAS MVC - F",         pj: 14, pg:  2, pp: 12, ptsRegular: 16, ptsRonda: 0, total: 16, difSet: -26 },
       { pos:  8, equipo: "EMPALME OLMOS A",             pj: 14, pg:  2, pp: 12, ptsRegular: 16, ptsRonda: 0, total: 16, difSet: -28 }
     ]
-  }
+  },
+
+  "APERTURA 2026 — FEMENINO K": {
+  regular: [
+    { pos:  1, equipo: "OLIMPIA B",            pj:  9, pg: 9, pp: 0, ptsRegular: 18, ptsRonda: 0, total: 18, difSet: 27 },
+    { pos:  2, equipo: "LA FRANJA B",          pj:  9, pg: 7, pp: 2, ptsRegular: 16, ptsRonda: 0, total: 16, difSet: 14 },
+    { pos:  3, equipo: "MILENIALS D",          pj:  9, pg: 7, pp: 2, ptsRegular: 16, ptsRonda: 0, total: 16, difSet: 11 },
+    { pos:  4, equipo: "INFIT CLUB LA COSTA", pj:  9, pg: 7, pp: 2, ptsRegular: 16, ptsRonda: 0, total: 16, difSet: 12 },
+    { pos:  5, equipo: "CPC PANDO",           pj:  9, pg: 4, pp: 5, ptsRegular: 13, ptsRonda: 0, total: 13, difSet: -3 },
+    { pos:  6, equipo: "PROGRESO B",          pj:  9, pg: 3, pp: 6, ptsRegular: 12, ptsRonda: 0, total: 12, difSet: -7 },
+    { pos:  7, equipo: "CITY PARK C",         pj:  9, pg: 3, pp: 6, ptsRegular: 12, ptsRonda: 0, total: 12, difSet: -8 },
+    { pos:  8, equipo: "UNION SRS BLUE",      pj:  9, pg: 3, pp: 6, ptsRegular: 12, ptsRonda: 0, total: 12, difSet: -8 },
+    { pos:  9, equipo: "EMPALME OLMOS B",     pj:  9, pg: 2, pp: 7, ptsRegular: 11, ptsRonda: 0, total: 11, difSet: -14 },
+    { pos: 10, equipo: "PLAZA 12",            pj:  9, pg: 0, pp: 9, ptsRegular:  9, ptsRonda: 0, total:  9, difSet: -24 }
+  ]
+},
+
+
+
+
+
+
+
+
+
+  
 };
+
